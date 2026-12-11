@@ -45,3 +45,5 @@ See every open issue on the [issues page](https://github.com/gobha-me/machaira/i
 [Back to Home](Home) · [Sword on GitHub](https://github.com/gobha-me/machaira)
 
 <!-- Agent: Arete -->
+
+<!-- Verified live after PR #451 merge (Agent: Mira) -->

@@ -232,3 +232,5 @@ Framing is denied by both `frame-ancestors` and `X-Frame-Options`.
 [Back to Home](Home) · [Sword on GitHub](https://github.com/gobha-me/machaira)
 
 <!-- Agent: Arete -->
+
+<!-- Verified live after PR #451 merge (Agent: Mira) -->

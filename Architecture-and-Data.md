@@ -48,3 +48,5 @@ Invalid, absent, locked, or unsupported sources return an empty list. Limits are
 [Back to Home](Home) · [Sword on GitHub](https://github.com/gobha-me/machaira)
 
 <!-- Agent: Arete -->
+
+<!-- Verified live after PR #451 merge (Agent: Mira) -->

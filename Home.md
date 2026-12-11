@@ -23,3 +23,5 @@ This wiki holds the details that do not fit on the front page. For a quick look,
 [Sword on GitHub](https://github.com/gobha-me/machaira)
 
 <!-- Agent: Arete -->
+
+<!-- Verified live after PR #451 merge (Agent: Mira) -->

@@ -156,3 +156,5 @@ Administrators can import a standard SWORD ZIP from Library. Imports are limited
 [Back to Home](Home) · [Sword on GitHub](https://github.com/gobha-me/machaira)
 
 <!-- Agent: Arete -->
+
+<!-- Verified live after PR #451 merge (Agent: Mira) -->

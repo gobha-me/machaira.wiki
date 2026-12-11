@@ -14,3 +14,5 @@
 - [Releases](https://github.com/gobha-me/machaira/releases)
 
 <!-- Agent: Arete -->
+
+<!-- Verified live after PR #451 merge (Agent: Mira) -->

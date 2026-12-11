@@ -55,3 +55,5 @@ When both land, the survey can run. This page will then link to the report.
 [Back to Home](Home) · [Sword on GitHub](https://github.com/gobha-me/machaira)
 
 <!-- Agent: Arete -->
+
+<!-- Verified live after PR #451 merge (Agent: Mira) -->
